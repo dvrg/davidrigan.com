@@ -1,4 +1,5 @@
 import type { MDXComponents } from 'mdx/types'
+import Image from 'next/image'
 import { ComponentPropsWithoutRef } from 'react'
 import { highlight } from 'sugar-high'
 
@@ -9,15 +10,29 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
       src,
       alt,
       caption,
+      width = 1200,
+      height = 675,
     }: {
       src: string
       alt: string
-      caption: string
+      caption?: string
+      width?: number
+      height?: number
     }) => {
       return (
         <figure>
-          <img src={src} alt={alt} className="rounded-xl" />
-          <figcaption className="text-center">{caption}</figcaption>
+          <Image
+            src={src}
+            alt={alt}
+            width={width}
+            height={height}
+            sizes="(max-width: 640px) 100vw, 608px"
+            priority
+            className="h-auto w-full rounded-xl"
+          />
+          {caption && (
+            <figcaption className="text-center">{caption}</figcaption>
+          )}
         </figure>
       )
     },
