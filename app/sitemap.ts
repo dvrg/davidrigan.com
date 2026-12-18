@@ -28,6 +28,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${WEBSITE_URL}/blog/salak-ii-2180-mdpl`,
+      lastModified: new Date('2026-12-19'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: `${WEBSITE_URL}/cv`,
       lastModified: new Date(),
       changeFrequency: 'monthly',

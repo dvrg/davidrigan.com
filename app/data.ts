@@ -52,6 +52,14 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    title:
+      'Salak II (2.180 MDPL): Pertama Kali Naik Gunung, Langsung Disuguhi Kabut Tebal dan Kaki Gemetar',
+    description:
+      'Kanopi rapat, akar basah, dan alasan kenapa kabut sering kali lebih berkesan dari puncak.',
+    link: '/blog/salak-ii-2180-mdpl',
+    uid: 'blog-4',
+  },
+  {
     title: 'Copilot Cloud Agent Cost Breakdown',
     description:
       'Analyzing the cost structure of Copilot Cloud Agent and its implications for cloud budgeting.',
